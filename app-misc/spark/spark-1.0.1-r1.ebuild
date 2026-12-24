@@ -18,3 +18,7 @@ src_install() {
 		dodoc *.md
 	fi
 }
+
+pkg_postrm() {
+	missing_function_xyz
+}
